@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07182e">
+  <meta name="description" content="Orlay Pay è una piattaforma live per ordini, pagamenti, ticketing e controllo dei ritiri per eventi ad alto traffico, con web app QR, flussi staff, operazioni offline-ready e dashboard per organizzatori.">
+  <title>Orlay Pay | Ordini, pagamenti e controllo ritiri per eventi</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900;950&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="design-v2">
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+
+  <div class="site-loader" aria-hidden="true">
+    <img src="assets/images/orlay-icon.png" width="92" height="92" alt="">
+  </div>
+
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="progress-line" aria-hidden="true"></div>
+  <div class="page-grain" aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+    <nav class="navbar navbar-expand-lg" aria-label="Navigazione principale">
+      <div class="container-xxl">
+        <a class="navbar-brand" href="#top" aria-label="Home Orlay Pay">
+          <img src="assets/images/orlay-logo.png" alt="Logo Orlay Pay" width="190" height="52">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Apri menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="#how-it-works">Come funziona</a></li>
+            <li class="nav-item"><a class="nav-link" href="#organizer-control">Controllo organizzatore</a></li>
+            <li class="nav-item"><a class="nav-link" href="#fan-experience">Esperienza fan</a></li>
+            <li class="nav-item"><a class="nav-link" href="#staff-workflow">Flusso staff</a></li>
+            <li class="nav-item"><a class="nav-link" href="#use-cases">Casi d’uso</a></li>
+            <li class="nav-item ms-lg-2"><a class="btn btn-brand btn-sm magnetic" href="#demo">Prenota review evento</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero-section section-space overflow-hidden" data-section>
+      <div class="hero-bg" aria-hidden="true">
+        <span class="orb orb-one"></span>
+        <span class="orb orb-two"></span>
+        <span class="orb orb-three"></span>
+        <span class="line-sweep line-one"></span>
+        <span class="line-sweep line-two"></span>
+      </div>
+
+      <div class="container-xxl position-relative">
+        <div class="row align-items-center g-5 hero-row">
+          <div class="col-lg-5">
+            <p class="eyebrow reveal-text" data-split>Per festival, stadi, arene e venue ad alta affluenza</p>
+            <h1 class="hero-title reveal-text" data-split>Trasforma i picchi live in vendite più fluide.</h1>
+            <p class="hero-copy reveal-up">Orlay Pay è una piattaforma live per ordini, pagamenti e ritiri negli eventi ad alta affluenza. Il pubblico ordina da una web app QR, lo staff serve ordini già pronti e gli organizzatori controllano ricavi, code e zone di ritiro in tempo reale.</p>
+
+            <div class="cta-row reveal-up" style="--delay:.15s">
+              <a class="btn btn-brand btn-lg magnetic" href="#demo">Richiedi una demo <span>→</span></a>
+              <a class="btn btn-soft btn-lg magnetic" href="#how-it-works">Vedi il flusso</a>
+            </div>
+
+            <div class="feature-chips reveal-up" style="--delay:.28s" aria-label="Punti di forza del prodotto">
+              <span>Nessun download app</span>
+              <span>Pagamento online o al bar</span>
+              <span>Ritiro per zona</span>
+              <span>Dashboard ricavi live</span>
+              <span>Creato per i picchi evento</span>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="hero-visual reveal-device" data-parallax-wrap>
+              <div class="visual-badge badge-live" data-parallax="-12"><i></i> Dashboard live di esempio</div>
+              <div class="visual-badge badge-qr" data-parallax="14">Web app QR · nessun download</div>
+
+              <div class="dashboard-card hero-dashboard" data-parallax="8">
+                <div class="window-bar">
+                  <span></span><span></span><span></span>
+                  <b>Control room organizzatore</b>
+                  <em>Dati evento illustrativi</em>
+                </div>
+
+                <div class="dashboard-body">
+                  <div class="dashboard-head">
+                    <img src="assets/images/orlay-logo.png" alt="Orlay Pay" width="150" height="42">
+                    <div>
+                      <small>Festival Estate 2026</small>
+                      <b>Ricavi live, code e controllo ritiri</b>
+                    </div>
+                    <div class="live-pill"><i></i> Live</div>
+                  </div>
+
+                  <div class="kpi-grid">
+                    <article class="kpi-card primary"><small>Ricavi</small><b data-count="128540" data-prefix="€">€0</b><span>Valore live di esempio</span></article>
+                    <article class="kpi-card"><small>Ordini</small><b data-count="2734">0</b><span>Su 6 punti servizio</span></article>
+                    <article class="kpi-card"><small>Valore medio ordine</small><b>€12.80</b><span>Food, drink e merch</span></article>
+                    <article class="kpi-card"><small>Ritiri pronti</small><b data-count="186">0</b><span>In attesa per zona</span></article>
+                  </div>
+
+                  <div class="hero-console-grid">
+                    <div class="event-map mini-map" aria-label="Anteprima mappa zone live">
+                      <div class="map-floor"></div>
+                      <div class="venue-plate"></div>
+                      <span class="zone zone-stage">Palco</span>
+                      <span class="zone zone-food">Food Court</span>
+                      <span class="zone zone-vip">VIP</span>
+                      <span class="zone zone-bar">Bar</span>
+                      <span class="zone zone-hospitality">Hospitality</span>
+                      <span class="zone zone-merch">Merch</span>
+                      <span class="zone zone-pickup">Ritiro B</span>
+                      <svg class="route-svg" viewBox="0 0 520 330" aria-hidden="true">
+                        <path class="route route-a" d="M70 250 C130 170 180 160 240 185 S345 220 450 90"></path>
+                        <path class="route route-b" d="M88 110 C150 125 180 200 250 215 S360 245 465 255"></path>
+                        <path class="route route-c" d="M120 265 C200 245 230 200 280 155 S360 92 430 80"></path>
+                      </svg>
+                      <span class="moving-dot dot-one"></span>
+                      <span class="moving-dot dot-two"></span>
+                      <span class="moving-dot dot-three"></span>
+                    </div>
+
+                    <aside class="console-side">
+                      <div class="alert-card hot">
+                        <small>Zona critica rilevata</small>
+                        <b>Food Court</b>
+                        <p>Apri la corsia Ritiro B e sposta due persone dello staff prima della prossima pausa.</p>
+                      </div>
+                      <div class="area-progress">
+                        <span style="--w:88%">Lounge VIP</span>
+                        <span style="--w:76%">Food Court</span>
+                        <span style="--w:62%">Bar Centrale</span>
+                        <span style="--w:48%">Store Merch</span>
+                      </div>
+                    </aside>
+                  </div>
+                </div>
+              </div>
+
+              <div class="phone-card" data-parallax="-10" aria-label="Anteprima web app QR per il pubblico">
+                <div class="phone-top"></div>
+                <div class="phone-logo"><img src="assets/images/orlay-icon.png" width="38" height="38" alt=""></div>
+                <small>Zona ritiro</small>
+                <b>Food Court B</b>
+                <p>Ordine #1842 pronto in 6 min</p>
+                <div class="pickup-code">QR 58K2</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="what-is" class="section-space what-section" data-section>
+      <div class="container-xxl">
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-lg-8">
+            <p class="eyebrow reveal-text" data-split>Cos’è Orlay Pay?</p>
+            <h2 class="section-title mx-auto reveal-text" data-split>Una piattaforma per le vendite durante gli eventi.</h2>
+            <p class="section-copy mx-auto reveal-up">Orlay Pay non è solo uno strumento di pagamento. È un livello operativo per food and beverage, hospitality, aree VIP, merchandising e punti di ritiro dedicati durante gli eventi live.</p>
+          </div>
+        </div>
+
+        <div class="stage-grid" data-animate-group>
+          <article class="stage-card reveal-up">
+            <span>Prima</span>
+            <h3>Configura il flusso evento</h3>
+            <p>Imposta menu, prezzi, zone di ritiro, punti servizio, flussi pubblico, codici QR e pagamenti prima dell’apertura.</p>
+          </article>
+          <article class="stage-card reveal-up">
+            <span>Durante</span>
+            <h3>Controlla la domanda in tempo reale</h3>
+            <p>Permetti al pubblico di ordinare dal telefono, allo staff di servire ordini strutturati e monitora la pressione live per area.</p>
+          </article>
+          <article class="stage-card reveal-up">
+            <span>Dopo</span>
+            <h3>Migliora l’evento successivo</h3>
+            <p>Capisci cosa ha venduto, dove si sono create le code, quali zone hanno reso meno e cosa cambiare la prossima volta.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="platform-readiness" class="section-space foundation-section" data-section>
+      <div class="container-xxl">
+        <div class="row align-items-end g-4 mb-5">
+          <div class="col-lg-7">
+            <p class="eyebrow reveal-text" data-split>Prontezza della piattaforma</p>
+            <h2 class="section-title reveal-text" data-split>Progettata per la vera pressione delle operazioni live.</h2>
+          </div>
+          <div class="col-lg-5">
+            <p class="section-copy mb-0 reveal-up">Orlay Pay supporta gli aspetti pratici che contano per gli organizzatori: flussi di ticketing, ordini food and beverage, connettività instabile, fallback di pagamento e fiscalizzazione.</p>
+          </div>
+        </div>
+
+        <div class="foundation-grid" data-animate-group>
+          <article class="small-feature reveal-up"><h3>Flusso integrato con il ticketing</h3><p>Collega accesso del pubblico, momenti di ingresso QR e flussi segmentati con ordini, ritiri e aree servizio.</p></article>
+          <article class="small-feature reveal-up"><h3>Operazioni pronte anche offline</h3><p>Mantieni i flussi staff utilizzabili anche con connessione instabile, poi sincronizza le attività quando la rete torna affidabile.</p></article>
+          <article class="small-feature reveal-up"><h3>Supporto avanzato alla fiscalizzazione</h3><p>Prepara dati di vendita, ricevute e report operativi per i requisiti fiscali delle vendite strutturate negli eventi.</p></article>
+          <article class="small-feature reveal-up"><h3>Pagamenti con fallback</h3><p>Usa il pagamento online quando è adatto e mantieni il paga al bar quando venue, pubblico o connessione richiedono flessibilità.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section-space steps-section" data-section>
+      <div class="container-xxl">
+        <div class="row align-items-end g-4 mb-5">
+          <div class="col-lg-7">
+            <p class="eyebrow reveal-text" data-split>Come funziona in 4 passaggi</p>
+            <h2 class="section-title reveal-text" data-split>Scansiona, ordina, paga online o al bar, poi ritira.</h2>
+          </div>
+          <div class="col-lg-5">
+            <p class="section-copy mb-0 reveal-up">Il flusso è semplice per il pubblico, strutturato per lo staff e misurabile per gli organizzatori. Non serve scaricare un’app.</p>
+          </div>
+        </div>
+
+        <div class="steps-line" data-animate-group>
+          <article class="step-card reveal-up">
+            <b>01</b>
+            <h3>Scansiona QR</h3>
+            <p>Il pubblico apre la web app da un QR in venue, tavolo, posto, zona o schermo.</p>
+          </article>
+          <article class="step-card reveal-up">
+            <b>02</b>
+            <h3>Ordina</h3>
+            <p>Vede menu, prezzi e disponibilità corretti per la propria area.</p>
+          </article>
+          <article class="step-card reveal-up">
+            <b>03</b>
+            <h3>Paga online o al bar</h3>
+            <p>Il pubblico paga online o mantiene l’ordine pronto da completare al banco.</p>
+          </article>
+          <article class="step-card reveal-up">
+            <b>04</b>
+            <h3>Ritiro</h3>
+            <p>Codice ritiro, zona, tempi e indicazioni restano visibili sul telefono.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="problem" class="section-space problem-section" data-section>
+      <div class="container-xxl">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <p class="eyebrow reveal-text" data-split>Il problema</p>
+            <h2 class="section-title reveal-text" data-split>La domanda di picco è dove i ricavi spariscono.</h2>
+            <p class="section-copy reveal-up">Quando il pubblico deve scegliere, pagare, aspettare e chiedere dove ritirare, la coda diventa una perdita di vendite.</p>
+            <div class="queue-scene reveal-left" aria-hidden="true">
+              <div class="counter-orbit"></div>
+              <div class="queue-rail"></div>
+              <span class="fan fan-1"></span>
+              <span class="fan fan-2"></span>
+              <span class="fan fan-3"></span>
+              <span class="fan fan-4"></span>
+              <div class="service-card"><b>Punto servizio</b><small>pressione capacità</small></div>
+              <div class="lost-sale-card"><small>Vendita persa</small><b>prima del checkout</b></div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="problem-grid" data-animate-group>
+              <article class="info-card reveal-up"><span>01</span><h3>Le vendite si perdono prima del checkout</h3><p>Le persone lasciano la fila, comprano meno o rimandano l’acquisto quando l’attesa sembra incerta.</p></article>
+              <article class="info-card reveal-up"><span>02</span><h3>Lo staff smette di servire e inizia a risolvere problemi</h3><p>Gli operatori perdono tempo a ricostruire ordini, controllare pagamenti e spiegare le istruzioni di ritiro.</p></article>
+              <article class="info-card reveal-up"><span>03</span><h3>I manager vedono il problema troppo tardi</h3><p>Ricavi, code, stato dei ritiri e performance delle zone sono spesso divisi tra strumenti diversi.</p></article>
+              <article class="info-card reveal-up"><span>04</span><h3>L’evento successivo parte da ipotesi</h3><p>Senza dati chiari, staffing, prezzi e layout vengono decisi sulla percezione invece che su evidenze.</p></article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="solution" class="section-space solution-section" data-section>
+      <div class="container-xxl">
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-lg-8">
+            <p class="eyebrow reveal-text" data-split>Il flusso connesso</p>
+            <h2 class="section-title mx-auto reveal-text" data-split>Un solo flusso connesso: ordina, paga, servi, controlla.</h2>
+            <p class="section-copy mx-auto reveal-up">Orlay Pay mantiene collegati percorso del pubblico, flusso staff e control room organizzatore nei momenti che contano di più.</p>
+          </div>
+        </div>
+
+        <div class="flow-grid" data-animate-group>
+          <article class="flow-card reveal-up"><i>1</i><h3>Il pubblico ordina più velocemente</h3><p>Scansiona un QR, vede il menu corretto, ordina dal telefono e riceve istruzioni di ritiro chiare.</p></article>
+          <article class="flow-card reveal-up"><i>2</i><h3>Lo staff serve più velocemente</h3><p>Ogni ordine arriva strutturato, con articoli, stato pagamento, codice ritiro e prossima azione già visibili.</p></article>
+          <article class="flow-card reveal-up"><i>3</i><h3>Gli organizzatori agiscono in tempo reale</h3><p>Vedono ricavi live, ordini in attesa, pressione sui ritiri e zone critiche prima che la congestione diventi vendita persa.</p></article>
+          <article class="flow-card reveal-up"><i>4</i><h3>Ogni evento migliora quello successivo</h3><p>Usa i dati post-evento per ottimizzare prezzi, staffing, layout e offerta.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="organizer-control" class="section-space dashboard-section" data-section>
+      <div class="container-xxl">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <p class="eyebrow reveal-text" data-split>Controllo organizzatore</p>
+            <h2 class="section-title reveal-text" data-split>Controlla l’evento mentre i ricavi sono ancora in gioco.</h2>
+            <p class="section-copy reveal-up">Monitora ricavi, ordini, pressione sui ritiri, punti servizio e aree critiche da una sola vista operativa live.</p>
+            <p class="caption reveal-up">Quando una zona si sovraccarica, il tuo team può aprire un’altra corsia ritiro, spostare staff, reindirizzare ospiti, mettere in pausa articoli non disponibili o promuovere un punto servizio più veloce prima che la coda diventi perdita di ricavi.</p>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="dashboard-card reveal-device">
+              <div class="window-bar">
+                <span></span><span></span><span></span>
+                <b>orlay-pay / operazioni-live</b>
+                <em>Controllo zone live</em>
+              </div>
+
+              <div class="dashboard-body">
+                <div class="dashboard-layout">
+                  <div>
+                    <div class="dash-stat-grid">
+                      <article><small>Ricavi live per area</small><b data-count="128540" data-prefix="€">€0</b></article>
+                      <article><small>Ordini ritiro in attesa</small><b data-count="186">0</b></article>
+                      <article><small>Valore medio ordine</small><b>€12.80</b></article>
+                      <article><small>Mix prodotti</small><b>F&amp;B + merch</b></article>
+                    </div>
+
+                    <div class="large-chart">
+                      <div class="chart-header"><b>Domanda negli ultimi 90 minuti</b><span>Dashboard live di esempio</span></div>
+                      <svg viewBox="0 0 580 220" role="img" aria-label="Grafico domanda di esempio">
+                        <path class="grid-line" d="M20 180 H560 M20 135 H560 M20 90 H560 M20 45 H560"></path>
+                        <path class="chart-area" d="M20 180 C90 140 125 150 180 102 S285 125 350 72 S435 94 560 28 L560 202 L20 202 Z"></path>
+                        <path class="chart-line" d="M20 180 C90 140 125 150 180 102 S285 125 350 72 S435 94 560 28"></path>
+                      </svg>
+                    </div>
+                  </div>
+
+                  <aside class="dash-side">
+                    <div class="alert-card hot"><small>Punto servizio critico</small><b>Food Court A</b><p>Azione consigliata: apri la corsia Ritiro B.</p></div>
+                    <div class="next-actions">
+                      <b>Prossima azione consigliata</b>
+                      <ul>
+                        <li>Sposta 2 persone dello staff al Food Court</li>
+                        <li>Reindirizza il pubblico al punto ritiro disponibile più vicino</li>
+                        <li>Metti in pausa gli articoli non disponibili prima del checkout</li>
+                      </ul>
+                    </div>
+                  </aside>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fan-experience" class="section-space fan-section" data-section>
+      <div class="container-xxl">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5 order-lg-2">
+            <p class="eyebrow reveal-text" data-split>Esperienza fan</p>
+            <h2 class="section-title reveal-text" data-split>Una web app QR che trasforma ogni telefono in un canale di vendita.</h2>
+            <p class="section-copy reveal-up">Il pubblico apre Orlay Pay da un codice QR, senza scaricare app. Vede il menu dell’evento, ordina dal posto, paga online o completa al bar e riceve istruzioni di ritiro chiare.</p>
+          </div>
+
+          <div class="col-lg-7 order-lg-1">
+            <div class="fan-layout">
+              <div class="mobile-app-visual reveal-device" aria-label="Anteprima mobile della web app QR Orlay Pay">
+                <img class="mobile-app-img" src="assets/images/orlay-mobile-app.png" width="284" height="628" alt="Anteprima web app mobile per ordini Orlay Pay">
+              </div>
+
+              <div class="fan-cards" data-animate-group>
+                <article class="small-feature reveal-up"><h3>Menu per area</h3><p>Mostra prodotti, prezzi e disponibilità corretti per ogni zona, pubblico o punto servizio.</p></article>
+                <article class="small-feature reveal-up"><h3>Checkout veloce</h3><p>Permetti al pubblico di pagare dal telefono e ridurre la seconda coda al banco.</p></article>
+                <article class="small-feature reveal-up"><h3>Fallback paga al bar</h3><p>Se il pagamento online non è il percorso giusto, il pubblico può completare l’acquisto al bar senza perdere l’ordine.</p></article>
+                <article class="small-feature reveal-up"><h3>Ritiro guidato</h3><p>Punto ritiro, codice, tempo stimato e indicazioni restano visibili sul telefono.</p></article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="staff-workflow" class="section-space staff-section" data-section>
+      <div class="container-xxl">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <p class="eyebrow reveal-text" data-split>Flusso staff</p>
+            <h2 class="section-title reveal-text" data-split>Lo staff serve gli ordini invece di ricostruirli.</h2>
+            <p class="section-copy reveal-up">Ogni ordine arriva sul dispositivo staff con articoli, quantità, stato pagamento, codice ritiro e prossima azione già chiari.</p>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="staff-screen reveal-device">
+              <div class="window-bar dark">
+                <span></span><span></span><span></span>
+                <b>Schermo servizio staff</b>
+                <em>Bar Centrale</em>
+              </div>
+              <div class="pos-visual-wrap" aria-label="Anteprima POS Orlay Pay e dispositivo servizio staff">
+                <div class="pos-floating-card pos-card-left" aria-hidden="true">
+                  <small>Pre-ordine</small>
+                  <b>Pronto da servire</b>
+                  <span>Articoli e pagamento già strutturati</span>
+                </div>
+                <div class="pos-floating-card pos-card-right" aria-hidden="true">
+                  <small>Prossima azione</small>
+                  <b>Conferma ritiro</b>
+                  <span>Codice, consegna e stato coda visibili</span>
+                </div>
+                <img class="pos-terminal-img" src="assets/images/orlay-pos-terminal.png" width="480" height="480" alt="Anteprima terminale POS Orlay Pay e schermo ordini staff">
+              </div>
+              <div class="staff-feature-grid" data-animate-group>
+                <article class="small-feature reveal-up"><h3>Ordini strutturati</h3><p>Nessuna interpretazione manuale, screenshot o nota scritta a mano.</p></article>
+                <article class="small-feature reveal-up"><h3>Stato pagamento visibile</h3><p>Lo staff vede subito se l’ordine è pagato online, in sospeso, fallito o pronto per il ritiro.</p></article>
+                <article class="small-feature reveal-up"><h3>Conferma ritiro</h3><p>Consegna tramite codice, conferma il passaggio e mantiene aggiornata la coda ritiro.</p></article>
+                <article class="small-feature reveal-up"><h3>Meno formazione nei momenti di picco</h3><p>Il flusso è pensato per onboarding rapido e finestre di servizio ad alta pressione.</p></article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="zones" class="section-space zones-section" data-section>
+      <div class="container-xxl">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5 order-lg-2">
+            <p class="eyebrow reveal-text" data-split>Percorsi, mappe e aree</p>
+            <h2 class="section-title reveal-text" data-split>Usa zone e punti ritiro per ridurre la pressione della folla.</h2>
+            <p class="section-copy reveal-up">Configura aree servizio, gruppi ritiro, percorsi dedicati e menu per pubblico specifico, così ogni persona sa dove andare e cosa fare.</p>
+            <div class="operational-alert reveal-up">
+              <small>Alert operativo di esempio</small>
+              <b>Il Food Court supera la soglia di ritiro.</b>
+              <p>Apri la corsia Ritiro B e sposta due persone dello staff prima della prossima pausa.</p>
+            </div>
+            <div class="map-actions reveal-up" role="group" aria-label="Controlli demo mappa">
+              <button class="btn btn-soft btn-sm active" type="button" data-zone="food">Food Court</button>
+              <button class="btn btn-soft btn-sm" type="button" data-zone="vip">Area VIP</button>
+              <button class="btn btn-soft btn-sm" type="button" data-zone="bar">Percorso Bar</button>
+              <button class="btn btn-brand btn-sm" type="button" data-zone="pickup">Flusso Ritiro</button>
+            </div>
+          </div>
+
+          <div class="col-lg-7 order-lg-1">
+            <div class="map-app reveal-up" data-map-stage>
+              <aside class="map-sidebar" aria-label="Scorciatoie strumenti mappa">
+                <img src="assets/images/orlay-icon.png" alt="Icona Orlay Pay" width="38" height="38">
+                <span>⌘</span><span>◌</span><span>⌁</span><span class="active">⌖</span><span>⚙</span>
+              </aside>
+
+              <div class="map-main">
+                <div class="map-top">
+                  <div>
+                    <b>Mappa evento</b>
+                    <small>Arena Live · zone servizio ad alta densità</small>
+                  </div>
+                  <div class="zoom-ui" aria-label="Controlli zoom mappa">
+                    <span>Zoom <em data-zoom-label>82%</em></span>
+                    <button type="button" aria-label="Aumenta zoom">＋</button>
+                    <button type="button" aria-label="Riduci zoom">−</button>
+                  </div>
+                </div>
+
+                <div class="map-canvas zone-food" aria-label="Mappa evento 3D animata per zone">
+                  <div class="map-grid-floor"></div>
+                  <div class="map-zoom-layer">
+                  <div class="venue-shadow"></div>
+                  <div class="venue-plate"></div>
+
+                  <div class="zone zone-stage"><strong>PALCO</strong><small>Palco principale</small></div>
+                  <div class="zone zone-food"><strong>FOOD COURT</strong><small>12 vendor</small></div>
+                  <div class="zone zone-vip"><strong>AREA VIP</strong><small>flusso riservato</small></div>
+                  <div class="zone zone-bar"><strong>BAR</strong><small>punto di picco</small></div>
+                  <div class="zone zone-hospitality"><strong>HOSPITALITY</strong><small>area premium</small></div>
+                  <div class="zone zone-merch"><strong>MERCH</strong><small>prodotti fan</small></div>
+                  <div class="zone zone-pickup"><strong>RITIRO</strong><small>ordini pronti</small></div>
+
+                  <span class="service-dot s1"></span>
+                  <span class="service-dot s2"></span>
+                  <span class="service-dot s3"></span>
+                  <span class="service-dot s4"></span>
+                  <span class="service-dot s5"></span>
+                  <span class="service-dot s6"></span>
+                  <span class="service-dot s7"></span>
+                  <span class="service-dot s8"></span>
+
+                  <svg class="route-svg" viewBox="0 0 900 620" preserveAspectRatio="none" aria-hidden="true">
+                    <path id="routeFood" class="route-path path-food" d="M94 468 C160 360 220 300 314 290 S430 348 506 316 S622 198 756 160"></path>
+                    <path id="routeVip" class="route-path path-vip" d="M108 476 C232 408 292 386 392 326 S542 230 754 166"></path>
+                    <path id="routeBar" class="route-path path-bar" d="M118 486 C260 504 394 464 506 416 S656 370 786 438"></path>
+                    <path id="routePickup" class="route-path path-pickup" d="M126 484 C238 430 346 450 456 456 S582 506 724 506"></path>
+                    <circle class="svg-flow-dot dot-food" r="9">
+                      <animateMotion dur="5.4s" repeatCount="indefinite"><mpath href="#routeFood"></mpath></animateMotion>
+                    </circle>
+                    <circle class="svg-flow-dot dot-food dot-delay" r="7">
+                      <animateMotion dur="5.4s" begin="-2.7s" repeatCount="indefinite"><mpath href="#routeFood"></mpath></animateMotion>
+                    </circle>
+                    <circle class="svg-flow-dot dot-vip" r="9">
+                      <animateMotion dur="5.7s" repeatCount="indefinite"><mpath href="#routeVip"></mpath></animateMotion>
+                    </circle>
+                    <circle class="svg-flow-dot dot-bar" r="9">
+                      <animateMotion dur="5.2s" repeatCount="indefinite"><mpath href="#routeBar"></mpath></animateMotion>
+                    </circle>
+                    <circle class="svg-flow-dot dot-pickup" r="9">
+                      <animateMotion dur="5.6s" repeatCount="indefinite"><mpath href="#routePickup"></mpath></animateMotion>
+                    </circle>
+                  </svg>
+
+                  <span class="moving-dot moving-one" aria-hidden="true"></span>
+                  <span class="moving-dot moving-two" aria-hidden="true"></span>
+                  <span class="moving-dot moving-three" aria-hidden="true"></span>
+
+                  <span class="map-label label-food">Percorso Food Court attivo</span>
+                  <span class="map-label label-vip">Flusso area VIP</span>
+                  <span class="map-label label-bar">Pressione Bar</span>
+                  <span class="map-label label-pickup">Flusso Ritiro</span>
+
+                  <div class="zone-pulse pulse-food"></div>
+                  <div class="zone-pulse pulse-bar"></div>
+                  </div>
+                </div>
+
+                <div class="map-legend" aria-label="Legenda mappa">
+                  <span><i class="lg-food"></i> Food Court</span>
+                  <span><i class="lg-vip"></i> Area VIP</span>
+                  <span><i class="lg-bar"></i> Bar</span>
+                  <span><i class="lg-hospitality"></i> Hospitality</span>
+                  <span><i class="lg-merch"></i> Merch</span>
+                  <span><i class="lg-pickup"></i> Pickup</span>
+                  <span><i class="lg-route"></i> Flusso in tempo reale</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="zone-feature-grid mt-5" data-animate-group>
+          <article class="small-feature reveal-up"><h3>Food court</h3><p>Instrada gli ordini al punto ritiro corretto e rileva le aree sovraccariche prima che le code crescano.</p></article>
+          <article class="small-feature reveal-up"><h3>Bar e punti servizio</h3><p>Bilancia la domanda tra più banchi e apri corsie rapide quando serve.</p></article>
+          <article class="small-feature reveal-up"><h3>VIP e hospitality</h3><p>Crea menu, punti ritiro e percorsi dedicati per ospiti premium.</p></article>
+          <article class="small-feature reveal-up"><h3>Merchandising</h3><p>Gestisci finestre d’acquisto brevi e intense senza mescolare code merch con traffico food and beverage.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="use-cases" class="section-space use-section" data-section>
+      <div class="container-xxl">
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-lg-8">
+            <p class="eyebrow reveal-text" data-split>Contesti ideali</p>
+            <h2 class="section-title mx-auto reveal-text" data-split>Creato per eventi dove le finestre di picco decidono i ricavi.</h2>
+            <p class="section-copy mx-auto reveal-up">Orlay Pay è ideale quando migliaia di ospiti, più punti servizio e finestre d’acquisto brevi creano pressione su vendite, staff e ritiri.</p>
+          </div>
+        </div>
+
+        <div class="use-grid" data-animate-group>
+          <article class="use-card reveal-up"><h3>Festival e concerti</h3><p>Pause brevi, folla densa e alta domanda food and beverage.</p></article>
+          <article class="use-card reveal-up"><h3>Stadi e arene</h3><p>Più bar, food court e zone posti con picchi sincronizzati.</p></article>
+          <article class="use-card reveal-up"><h3>Aree hospitality e VIP</h3><p>Menu dedicati, flussi premium e punti ritiro separati.</p></article>
+          <article class="use-card reveal-up"><h3>Stand merchandising</h3><p>Finestre di acquisto ad alta intensità prima, durante e dopo lo show.</p></article>
+          <article class="use-card reveal-up"><h3>Eventi corporate e privati</h3><p>Pubblico controllato, accessi segmentati ed esperienze servizio su misura.</p></article>
+        </div>
+
+        <p class="credibility-line reveal-up">Non ogni venue ha bisogno di Orlay Pay. È pensato per eventi in cui code, punti servizio e domanda di picco influenzano direttamente i ricavi.</p>
+      </div>
+    </section>
+
+    <section id="analytics" class="section-space analytics-section" data-section>
+      <div class="container-xxl">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <p class="eyebrow reveal-text" data-split>Analisi per l’evento successivo</p>
+            <h2 class="section-title reveal-text" data-split>Trasforma ogni evento in un piano migliore per il prossimo.</h2>
+            <p class="section-copy reveal-up">Dopo l’evento, Orlay Pay mostra cosa ha convertito, cosa ha rallentato e dove la domanda è stata persa, così staffing, prezzi e layout successivi si basano sui dati.</p>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="analytics-board reveal-device">
+              <div class="analytics-kpis">
+                <span><small>Area più veloce</small><b>Lounge VIP</b></span>
+                <span><small>Finestra di picco</small><b>21:10</b></span>
+                <span><small>Prossima azione</small><b>Staffing</b></span>
+              </div>
+              <div class="report-grid" data-animate-group>
+                <article class="small-feature reveal-up"><h3>Performance aree</h3><p>Quali zone hanno venduto di più, rallentato o richiesto staff extra.</p></article>
+                <article class="small-feature reveal-up"><h3>Finestre di picco</h3><p>Quando la domanda è salita e quali punti servizio sono diventati colli di bottiglia.</p></article>
+                <article class="small-feature reveal-up"><h3>Mix prodotti</h3><p>Quali prodotti food, beverage, VIP o merch hanno generato ricavi.</p></article>
+                <article class="small-feature reveal-up"><h3>Pressione ritiri</h3><p>Dove si sono accumulati ordini in attesa e quanto è durato il servizio.</p></article>
+                <article class="small-feature reveal-up"><h3>Azioni per il prossimo evento</h3><p>Raccomandazioni pratiche per staff, menu, layout ritiri e instradamento del servizio.</p></article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="setup" class="section-space setup-section" data-section>
+      <div class="container-xxl">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <p class="eyebrow reveal-text" data-split>Setup operativo</p>
+            <h2 class="section-title reveal-text" data-split>Parti dagli asset che il tuo evento ha già.</h2>
+            <p class="section-copy reveal-up">Per preparare un evento, Orlay Pay mappa menu, punti servizio, zone ritiro, dispositivi staff, codici QR, contesto ticketing, fiscalizzazione e setup pagamenti.</p>
+          </div>
+          <div class="col-lg-7">
+            <div class="setup-grid" data-animate-group>
+              <article class="small-feature reveal-up"><h3>Menu e prezzi</h3><p>Crea menu separati per food, beverage, hospitality, VIP e merchandising.</p></article>
+              <article class="small-feature reveal-up"><h3>Punti servizio</h3><p>Mappa bar, banchi, corsie ritiro e flussi pubblico dedicati.</p></article>
+              <article class="small-feature reveal-up"><h3>Dispositivi staff</h3><p>Usa schermate ordine chiare per i team di servizio durante i picchi.</p></article>
+              <article class="small-feature reveal-up"><h3>Codici QR e pagamenti</h3><p>Collega accesso da browser, pagamento online e fallback paga al bar.</p></article>
+              <article class="small-feature reveal-up"><h3>Contesto ticketing</h3><p>Pianifica l’accesso agli ordini intorno a ingressi, tipi di pubblico, aree VIP e momenti di acquisto ad alta densità.</p></article>
+              <article class="small-feature reveal-up"><h3>Regole fiscali e offline</h3><p>Definisci regole per ricevute, fiscalizzazione e fallback connessione prima dell’inizio evento.</p></article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="section-space demo-section" data-section>
+      <div class="container-xxl">
+        <div class="demo-panel">
+          <div class="row g-5 align-items-start">
+            <div class="col-lg-5">
+              <p class="eyebrow eyebrow-dark reveal-text" data-split>Review del flusso evento</p>
+              <h2 class="section-title text-white reveal-text" data-split>Prenota una review del flusso evento di 30 minuti.</h2>
+              <p class="section-copy text-white-70 reveal-up">Mapperemo dimensione del pubblico, finestre di picco, bar, punti ritiro, aree VIP, flussi merchandising e setup pagamenti attuale, poi mostreremo come Orlay Pay funzionerebbe sul tuo evento.</p>
+              <ul class="demo-list reveal-up">
+                <li>Review di pubblico e finestre di picco</li>
+                <li>Mappatura punti servizio e zone ritiro</li>
+                <li>Walkthrough di web app QR, flusso staff e dashboard organizzatore</li>
+              </ul>
+            </div>
+
+            <div class="col-lg-7">
+              <form class="demo-form reveal-up" action="#" method="post" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="fullName">Nome completo</label>
+                    <input class="form-control" id="fullName" name="fullName" autocomplete="name" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="company">Azienda / venue</label>
+                    <input class="form-control" id="company" name="company" autocomplete="organization" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="role">Ruolo</label>
+                    <input class="form-control" id="role" name="role" placeholder="Organizer, venue manager, responsabile F&B">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="eventType">Tipo evento</label>
+                    <select class="form-select" id="eventType" name="eventType" required>
+                      <option value="">Seleziona</option>
+                      <option>Festival</option>
+                      <option>Concerto</option>
+                      <option>Stadio / arena</option>
+                      <option>Hospitality / VIP</option>
+                      <option>Evento corporate</option>
+                      <option>Altro</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="attendance">Affluenza prevista</label>
+                    <input class="form-control" id="attendance" name="attendance" placeholder="Esempio: 15.000">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="servicePoints">Numero di punti servizio</label>
+                    <input class="form-control" id="servicePoints" name="servicePoints" placeholder="Esempio: 12 bar, 4 punti ritiro">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="eventDate">Data evento o stagione</label>
+                    <input class="form-control" id="eventDate" name="eventDate" placeholder="Esempio: Estate 2026">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="paymentSetup">Setup ordini / pagamenti attuale</label>
+                    <input class="form-control" id="paymentSetup" name="paymentSetup" placeholder="POS, cashless, QR, manuale">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email">Email</label>
+                    <input class="form-control" id="email" name="email" type="email" autocomplete="email" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="phone">Telefono</label>
+                    <input class="form-control" id="phone" name="phone" type="tel" autocomplete="tel">
+                  </div>
+                  <div class="col-12">
+                    <label for="goal">Cosa vuoi migliorare?</label>
+                    <textarea class="form-control" id="goal" name="goal" rows="4" placeholder="Code, pressione ritiri, report vendite, flusso VIP, velocità staff..."></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-brand w-100" type="submit">Prenota la mia review evento</button>
+                    <p class="privacy-copy">Ti contattiamo solo per preparare la demo Orlay Pay sul tuo evento. Nessuno spam commerciale generico.</p>
+                    <div class="form-status" role="status" aria-live="polite"></div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-xxl">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/images/orlay-logo.png" alt="Logo Orlay Pay" width="160" height="44">
+          <p>Orlay Pay è una piattaforma live per ordini, pagamenti e controllo ritiri per eventi ad alto traffico.</p>
+        </div>
+
+        <div class="footer-columns">
+          <nav aria-label="Link prodotto footer">
+            <h3>Prodotto</h3>
+            <a href="#how-it-works">Come funziona</a>
+            <a href="#organizer-control">Controllo organizzatore</a>
+            <a href="#fan-experience">Web app pubblico</a>
+            <a href="#staff-workflow">Flusso staff</a>
+            <a href="#analytics">Analisi evento</a>
+          </nav>
+          <nav aria-label="Link casi d’uso footer">
+            <h3>Casi d’uso</h3>
+            <a href="#use-cases">Festival</a>
+            <a href="#use-cases">Stadi e arene</a>
+            <a href="#use-cases">Hospitality e VIP</a>
+            <a href="#zones">Food court</a>
+            <a href="#zones">Merchandising</a>
+          </nav>
+          <nav aria-label="Link azienda footer">
+            <h3>Azienda</h3>
+            <a href="#demo">Contatto</a>
+            <a href="#demo">Prenota review evento</a>
+            <a href="#demo">Informativa privacy</a>
+            <a href="#demo">Termini di servizio</a>
+            <a href="#demo">Sicurezza</a>
+          </nav>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year></span> Orlay Pay. Mantieni le vendite attive durante i picchi di domanda.</p>
+        <p>Creato per ordini integrati al ticketing, pagamenti, servizio staff, fiscalizzazione e controllo zone live.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
